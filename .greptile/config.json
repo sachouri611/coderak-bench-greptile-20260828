@@ -1,0 +1,1 @@
+{"strictness":1,"statusCheck":true,"triggerOnUpdates":false,"rules":[{"id":"no-eval","rule":"Files under src/core must never call eval on data received from a caller.","scope":["src/core/**"],"severity":"high"}]}
